@@ -27,13 +27,15 @@ This document is a work in progress
 > > colors are light themed by default. on-dark variants are used when colors are used within a dark themed container
 
 Class helpers will be found at the helpers folder
-    surfaces
-      - flat (no shadow/outline), outlined, card
     typography
-      - Google sans and Roboto
-      
-      
-elevation/shadow
+      - Google sans and Roboto  
+    elevation/shadow
+    outlines
+      - container outline, field outlines, active outlines
+
+  Placeholders - these are custom made designs (group of variables) whereas base contains single property variables, placeholders contain multiple properties still inherited from base but defined as a group
+  - surfaces(property declaration variables)
+  - flat (no shadow/outline), outlined, card
     
   helpers
     general
@@ -49,12 +51,13 @@ elevation/shadow
       - grids (auto-responsive-grids(min,max) mixins, )
       - actionable microinteractions (actionable(color))
 
-Components
+Components (CSS Components) with state
   - these are new elements not found in html, or enhanced existing elements. should be in classes
   - should be for single use
   - may contain children but should only be        specific as a single component
-  - e.g. Card, Button, Dialog (with layout), Tab-layout, scaffold layout
+  - e.g. Card, Button, Dialog (with layout), Tab-layout, scaffold-layout
   - tablayout, cardlayout
+  - tab-item tab-item--active
   - as if css virtually will rely on the html naming. if the element has .column class, css will make a flex column layout. the source of truth is on the class name. e.g. .card means it looks like a card, .button means it looks like a button
 
 Modules
